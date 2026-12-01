@@ -4,8 +4,10 @@ Infraestructura segura para detectar plazas de aparcamiento libres
 mediante visión artificial (simulación) y notificar por Telegram.
 
 ## Miembros
-- Nombre 1
-- Nombre 2
+Bryan Nahin Escalante Bautista
+Ruben Cortijo Pacheco
+Alejandro Vasquez Zerpa
+
 
 ## Escenario
 Prueba de concepto (PoC) con vídeo simulado sobre Proxmox: 4 VMs
