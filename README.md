@@ -4,9 +4,9 @@ Infraestructura segura para detectar plazas de aparcamiento libres
 mediante visión artificial (simulación) y notificar por Telegram.
 
 ## Miembros
-Bryan Nahin Escalante Bautista
-Ruben Cortijo Pacheco
-Alejandro Vasquez Zerpa
+- Bryan Nahin Escalante Bautista
+- Ruben Cortijo Pacheco
+- Alejandro Vasquez Zerpa
 
 
 ## Escenario
