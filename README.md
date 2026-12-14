@@ -100,7 +100,6 @@ Aparka-t/
 | 4 | Ciberseguretat i hardening | Pendent |
 | 5 | Alta disponibilitat i resiliència | Pendent |
 
-> Ajusta la taula d'estat als lliuraments reals del curs.
 
 ## Llicència i ús
 
