@@ -1,6 +1,13 @@
-Descripció diagrama 1 → Es veu la integració del projecte dins de la xarxa de l’aula. En aquesta part l’element central és el servidor Proxmox VE(192.168.0.150 amb 64 GB de RAM), connectat al punt d’accés de l’aula on es connecta al rúter del centre que surt a internet, els administradors i el telèfon mòbil (És el que actua com càmera IP) es connecten per Wi-Fi.
+Descripció diagrama 1 → Es veu la integració del projecte dins de la xarxa de l’aula. 
+En aquesta part l’element central és el servidor Proxmox VE(192.168.0.150 amb 64 GB de RAM), 
+connectat al punt d’accés de l’aula on es connecta al rúter del centre que surt a internet, 
+els administradors i el telèfon mòbil (És el que actua com càmera IP) es connecten per Wi-Fi.
 
 
 
-Descripció diagrama 2 → S’ha dissenyat l’arquitectura virtualitzada i l’estratègia de seguretat per capes. El tallafoc OPNsense (VM101) opera com a Rúter-on-a-stick, connectant la interfície perimetral WAN(vmbr0, 192.168.0.232) amb l’enllaç troncal intern trunk 802.1Q (vnet2). D’aquesta manera, tot el trànsit entre subxarxes passa obligatòriament pel motor d’inspecció suricata en mode IPS.
+Descripció diagrama 2 → S’ha dissenyat l’arquitectura virtualitzada i l’estratègia de seguretat 
+per capes. El tallafoc OPNsense (VM101) opera com a Rúter-on-a-stick, connectant la interfície 
+perimetral WAN(vmbr0, 192.168.0.232) amb l’enllaç troncal intern trunk 802.1Q (vnet2).
+D’aquesta manera, tot el trànsit entre subxarxes passa obligatòriament pel motor d’inspecció suricata 
+en mode IPS.
 
